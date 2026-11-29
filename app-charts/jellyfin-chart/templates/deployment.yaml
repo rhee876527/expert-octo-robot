@@ -86,7 +86,7 @@ spec:
         - name: jellyfin-tmpfs0
           emptyDir:
             medium: Memory
-            sizeLimit: 16Gi
+            sizeLimit: 8Gi
         - hostPath:
             path: '{{ include "get.mediaDir" . }}/tv'
           name: jellyfin-hostpath3
