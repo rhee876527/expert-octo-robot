@@ -4,7 +4,7 @@ secrets:
 
 image:
   repository: quay.io/invidious/invidious
-  tag: master-arm64@sha256:defa6e6f1ea294b58e38b38cda83886af6aa00d117819867c93c3d3a93380809
+  tag: master-arm64@sha256:d89abce77e55a2eba6a5e8601ab3a1f9db838c9b80126a3effee080aa6a98c76
 
 postgresImage:
   repository: postgres
