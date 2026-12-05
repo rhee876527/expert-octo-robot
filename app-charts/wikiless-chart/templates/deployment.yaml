@@ -31,6 +31,8 @@ spec:
               value: redis://{{ .Values.valkey.SERVICE }}:6379
             - name: TZ
               value: "{{ .Values.env.TZ }}"
+            - name: wikimedia_useragent
+              value: "Wikiless/0.1.3 (source: https://github.com/rhee876527/YjsMwagQLo)"
           image: "{{ .Values.image.repository }}@{{ .Values.image.pinned }}"
           name: wikiless
           securityContext:
