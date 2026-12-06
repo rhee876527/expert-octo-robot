@@ -95,6 +95,7 @@ data:
           reverse_proxy wikiless:8080
       }
       import snippet_verified
+      header >Content-Security-Policy "img-src 'self' data:" "img-src 'self' data: https://thumb.wikimedia.org"
       reverse_proxy wikiless:8080
     }
     weddit.{{ include "get.domain" . }} {
