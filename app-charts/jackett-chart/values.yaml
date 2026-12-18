@@ -4,7 +4,7 @@ secrets:
 
 image:
   repository: linuxserver/jackett
-  tag: 0.25.204
+  tag: 0.25.212
 
 env:
   TZ: Africa/Nairobi
