@@ -4,7 +4,7 @@ secrets:
 
 image:
   repository: ghcr.io/rhee876527/cloudtube-ng
-  tag: latest@sha256:980364388038a51e1514829057bb165803090af01210ba63ea8f3c8da50ff76f
+  tag: latest@sha256:4df63da8de703ceaf74845edd3007f1e11fa4ba30a43d81299227700951926b2
 
 env:
   TZ: Africa/Nairobi
