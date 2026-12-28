@@ -98,15 +98,6 @@ data:
       header >Content-Security-Policy "img-src 'self' data:" "img-src 'self' data: https://thumb.wikimedia.org"
       reverse_proxy wikiless:8080
     }
-    weddit.{{ include "get.domain" . }} {
-      # Allowed for uptime monitor.
-      @monitor path /r/Fauxmoi/wiki/index/blistapproval
-      handle @monitor {
-          reverse_proxy redlib:8080
-      }
-      import snippet_verified
-      reverse_proxy redlib:8080
-    }
     tube.{{ include "get.domain" . }} {
       @robots path /robots.txt
       handle @robots {
