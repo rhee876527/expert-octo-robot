@@ -9,4 +9,4 @@ image:
   tag: 2.13.1@sha256:4c14f2ddb9c259903c464ac0423c936b10757bda7c57f8eb34b93efa903c8b8d
 proxyImage:
   repository: ghcr.io/tecnativa/docker-socket-proxy
-  pinned: 3.4-pr-186@sha256:840aec215a829ae057e81d14c919265f5c3ea903cb0c0a90b994c212d97822a0
+  pinned: 3.4@sha256:4b1720d61e834edd1045a6ea10ed1695d86a61b9e84ea4a4fd07069298cc8fd2
