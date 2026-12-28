@@ -1,8 +1,0 @@
-# values.yaml
-image:
-  repository: hookedbehemoth/neuters
-  tag: latest@sha256:17876b1d770779c21bfc2b4ba9db6f90f9f331160e95e34d9c8f5ca6ba8c47cc
-
-user:
-  PUID: 137
-  PGID: 141

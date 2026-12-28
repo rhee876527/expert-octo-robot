@@ -106,9 +106,6 @@ data:
       import snippet_verified
       reverse_proxy invidious:3000
     }
-    neuters.{{ include "get.domain" . }} {
-      reverse_proxy neuters:13369
-    }
     cloud.{{ include "get.domain" . }} {
       reverse_proxy nextcloud:80
       # Rewrites for Nextcloud-specific endpoints

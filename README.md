@@ -23,7 +23,6 @@ Renovate automatically updates container image tags and a helm-updater script au
 - nextcloud
 - sonarr
 - dozzle
-- neuters
 
 #### Install K3S
 
