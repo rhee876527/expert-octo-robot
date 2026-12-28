@@ -4,8 +4,7 @@ metadata:
   name: docker-socket-proxy-config
 data:
   haproxy.cfg.template: |
-    # Based on https://github.com/Tecnativa/docker-socket-proxy/blob/e2e684f20428f8724e1a524511744d0db6604cbe/system_files/usr/local/etc/haproxy/haproxy.cfg.template
-    # (PR #186 hardening, image tag 3.4-pr-186). Only change: maxconn (global +
+    # Only change: maxconn (global +
     # defaults) templated from .Values.caddyReplicas, preserving upstream's 75%
     # defaults-to-global ratio (3000/4000 at replicas=4).
     # Re-diff against upstream when bumping proxyImage.
