@@ -52,8 +52,8 @@ function detect_changes() {
 
     LAST_TRACKED_COMMIT=$(cat "$TRACKING_FILE")
 
-    # Compare last tracked commit with the latest remote main branch
-    CHANGED_FILES=$(git diff --name-only "$LAST_TRACKED_COMMIT" origin/main -- "$CHARTS_DIR" || true)
+    # Compare last tracked commit with the latest remote branch
+    CHANGED_FILES=$(git diff --name-only "$LAST_TRACKED_COMMIT" "origin/$BRANCH" -- "$CHARTS_DIR" || true)
 
     if [[ -n "$CHANGED_FILES" ]]; then
         echo "Detected changes in Helm charts:"
