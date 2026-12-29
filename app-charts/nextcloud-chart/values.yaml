@@ -4,7 +4,7 @@ secrets:
 
 image:
   repository: lscr.io/linuxserver/nextcloud
-  tag: latest@sha256:9af5c1e9fac6f1c2d10389a53605c09cdf09f47f108418de673b563bafbbb0f5
+  tag: latest@sha256:34981e0addfc0355ff0ebd039b287d3d6ff77f211b1c8fcf7df322d7260e4c65
 
 env:
   TZ: Africa/Nairobi
