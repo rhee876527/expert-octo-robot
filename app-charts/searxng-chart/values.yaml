@@ -4,7 +4,7 @@ secrets:
 
 image:
   repository: searxng/searxng
-  tag: latest@sha256:e1c0acfad9b6c0eebe68e286bd3d59080593133e943a7da1afe6ffe42f96f35d
+  tag: latest@sha256:867d7e0ac0f13890c4f2f6ed1b1b511ee385ec8906404132e9867013562287c0
 
 valkeyImage:
   repository: valkey/valkey
